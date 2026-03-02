@@ -246,7 +246,16 @@ body {
 function scrollToSection(id) {
   document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
 }
-
+:root {
+  --bg-primary: #0d1117;
+  --bg-secondary: #161b22;
+  --border-color: #30363d;
+  --text-primary: #e6edf3;
+  --text-secondary: #7d8590;
+  --accent: #238636;
+  --accent-hover: #2ea043;
+  --danger: #da3633;
+}
 function handleSubmit(event) {
   event.preventDefault();
   document.getElementById('formMessage').textContent =
